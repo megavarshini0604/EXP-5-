@@ -2,7 +2,7 @@
 
 | **Name:** | MEGAVARSHINI.A | **Reg. No.:** | 26019284 |
 |---|---|---|---|
-| **Date:** | 21-11-2026 | **Batch / Section:** | 26ODJO82 |
+| **Date:** | 22-11-2026 | **Batch / Section:** | 26ODJ082 |
 
 ---
 
